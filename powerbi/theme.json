@@ -1,0 +1,7 @@
+{
+  "name": "Sales Performance - Indigo",
+  "dataColors": ["#3157A4", "#12A594", "#F2A541", "#D95D5D", "#8067B7", "#58A6C8"],
+  "background": "#F4F7FB",
+  "foreground": "#18304B",
+  "tableAccent": "#3157A4"
+}

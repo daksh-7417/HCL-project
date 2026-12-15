@@ -1,0 +1,26 @@
+{
+  "source_file": "data/sales.csv",
+  "source_rows": 9994,
+  "clean_rows": 9994,
+  "rejected_rows": 0,
+  "rejection_reasons": {},
+  "missing_values_before_cleaning": {},
+  "optional_dimension_values_filled_as_unknown": {},
+  "sales_reconciliation": {
+    "source_sales": 2297200.8603,
+    "clean_sales": 2297200.8603,
+    "difference": 0.0,
+    "absolute_difference_pct": 0.0,
+    "within_0_1_percent": true
+  },
+  "baseline_checks": {
+    "duplicate_full_rows": 0,
+    "duplicate_source_row_ids": 0,
+    "invalid_or_missing_dates": 0,
+    "negative_sales_rows": 0,
+    "negative_profit_rows_preserved": 1871,
+    "nonpositive_quantity_rows": 0,
+    "ship_before_order_rows": 0
+  },
+  "status": "PASS"
+}
