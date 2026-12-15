@@ -13,6 +13,7 @@ Requirements: Python 3.10+ and the packages in `requirements.txt`.
 python -m pip install -r requirements.txt
 python python\clean_sales.py
 python python\build_dashboard.py
+python python\build_project_report.py
 python -m unittest discover -s python\tests -v
 jupyter notebook python\sales_analysis.ipynb
 ```
@@ -21,6 +22,8 @@ Open `powerbi\sales_dashboard.html` in a browser for the interactive preview.
 It has six KPI cards; Region, Category, and Segment slicers; Year/Quarter/Month
 trend granularity; clickable period drill-down; regional and category summaries;
 and a Top 10 product chart/table.
+The printable project report is generated at
+`reports\Sales_Performance_Project_Report.pdf`.
 
 ## Project layout
 
@@ -33,9 +36,10 @@ and a Top 10 product chart/table.
 | `python/tests/` | Focused tests for duplicate/date/negative amount handling and preservation of negative profit. |
 | `python/sales_analysis.ipynb` | Reproducible KPI, trend, product, and regional analysis. |
 | `python/build_dashboard.py` | Generates the standalone dashboard preview. |
+| `python/build_project_report.py` | Generates the PDF results and project-output guide. |
 | `sql/` | Oracle DDL, SQL*Loader mapping, dimension/fact load, views, and validation queries. |
 | `powerbi/` | Power Query, DAX measures, theme, interactive preview, and native PBIX build guide. |
-| `reports/` | Quality, project brief, Oracle runbook, and insight summary. |
+| `reports/` | PDF report, quality, project brief, Oracle runbook, and insight summary. |
 
 ## Data cleaning and reconciliation
 
